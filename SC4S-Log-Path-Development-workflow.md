@@ -21,4 +21,17 @@ Develop at least one test message harness using pytest. Additional tests may be 
 Note 1: Log paths are located relative to the project root in package/etc/conf.d/log_paths
 Note 2: Filters are located relative to the project root in a vendor specific sub folder package/etc/conf.d/filters
 
-* Review the event indexed in the test instance of Splunk 
+* Review the event indexed in the test instance of Splunk look for the indexed field sc4s_syslog_format, indexed fields are available in the event field list but are not in the raw event displayed
+* Identify a similar log path as required for the new format and copy the file. Name the log path using the syntax "p_format-vendor_product.conf.tmpl" Note SC4S uses golang templating to render the conf file for syslog-ng use.
+* Standard compliant RFC 5424 events and some legacy RFC 3164 events can be identified using the PROGRAM or message contents fields. If that is possible create a new filter in the filters path above.
+* Update the new log path to utilize a unique vendor_product notation for this technology
+* Update package/etc/context-local/splunk_index.conf to place any new events in an appropriate default index other than main
+* Update package/etc/context-local/vendor_product_by_source.conf and package/etc/context-local/vendor_product_by_source.csv to allow ip/host pattern identification by example
+
+# Run all tests
+
+All tests should now pass, verify using the output of pytest new tests did run.
+
+# Following the guidelines provided in CONTRIBUTING.md in the repo root submit a new pull request with your changes.
+
+
