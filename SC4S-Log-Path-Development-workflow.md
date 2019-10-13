@@ -1,7 +1,7 @@
 
 # Capture a sample
 
-Using either a network capture tool such as wireshark OR SC4S directly capture a full example of relative events. Its important to capture the preamble to the header typically in the form of `\<n\>` where n is a number 1-3 digits log.
+Using either a network capture tool such as wireshark OR SC4S directly capture a full example of relative events. Its important to capture the preamble to the header typically in the form of `<n>` where n is a number 1-3 digits log.
 
 Using SC4S configure the device to send events to the default port (514) then review events in Splunk using the search `index=main sourcetype=sc4s:fallback`. The event in Splunk should include the full original message in a field called `$RAWMSG`.
 
