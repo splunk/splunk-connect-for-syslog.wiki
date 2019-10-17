@@ -1,7 +1,10 @@
 ## Accessing container logs
-execute
+execute for podman
+
 > sudo podman logs SC4S
-OR
+
+execute for docker/docker compose
+
 > sudo docker logs SC4S
 
 ## Time out error reaching splunk server reported from curl in the docker container logs
