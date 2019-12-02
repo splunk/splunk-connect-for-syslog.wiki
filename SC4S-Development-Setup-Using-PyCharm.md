@@ -48,7 +48,7 @@ Our developers standard tools include PyCharm on MacOSX with a commercial licens
 Setup as follows
 - Server “Docker”
 - Configuration FIles ./docker-compose.yml
-- Service sc4s
+- Service test
 * Click Ok and Click Ok Again
 * Setup local unit tests
 * Click Add Configuration near the top right of the window
