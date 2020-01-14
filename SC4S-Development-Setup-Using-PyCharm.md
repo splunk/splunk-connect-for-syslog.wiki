@@ -4,12 +4,7 @@ Our developers standard tools include PyCharm on MacOSX with a commercial licens
 
 * Create an account on github.com 
 * Create a disposable Splunk base user ID and password
-* Register for a redhat develop subscription this project requires RedHat 7 (Rhel7) for building the container. 
-  - Create and account and visit https://access.redhat.com/management/activation_keys
-  - Note the organization ID
-  - Click New
-  - Name the activation key note this is can be any alphanumeric string
-  -Select Auto Attach
+
 
 ## Install tools
 
